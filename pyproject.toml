@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nnw"
+dynamic = ["version"]
+description = "noweb's weave and tangle in one Python file, byte for byte"
+readme = "README.md"
+license = { text = "BSD-2-Clause" }
+requires-python = ">=3.9"
+
+[project.scripts]
+nnw = "nnw:main"
+
+[tool.setuptools]
+py-modules = ["nnw"]
+
+[tool.setuptools.dynamic]
+version = { attr = "nnw.__version__" }
